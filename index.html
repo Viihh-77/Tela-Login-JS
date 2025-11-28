@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página do Usuário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<header>
+    <div class="header-container">
+        <img id="theme-light" src="/assets/TemaClaro.png" alt="Tema Claro">
+        <h1>Faça seu Login</h1>
+        <img id="theme-dark" src="/assets/TemaEscuro.png" alt="Tema Escuro">
+    </div>
+</header>
+
+<body>
+    <main class="container">
+        <div class="data-side">
+            <h2>CRIA SUA CONTA</h2>
+            <form action="#" method="get">
+
+                <div class="input-box">
+                    <input type="text" id="completeName" name="completeName" placeholder="Nome completo">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" id="nameUser" name="nameUser" placeholder="Nome de usuário">
+                </div>
+
+                <div class="input-box">
+                    <select name="sexualidade" id="sexualidade">
+                        <option value="" disabled selected>Selecione sua sexualidade</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="masculino">Masculino</option>
+                    </select>
+                </div>
+                
+                <button type="submit">CADASTRAR</button>
+            </form>
+        </div>
+
+        <div class="message-side">
+            <h2 id="welcome-msg">Bem-vindo de volta</h2>
+            <p>Acesse sua conta agora</p>
+            <button>ENTRAR</button>
+            <p>Números de Acessos: <span id="contador"></span></p>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

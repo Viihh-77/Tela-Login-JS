@@ -1,0 +1,221 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    width: 900px;
+    height: 500px;
+
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+}
+
+header {
+    width: 100%;
+    padding: 40px 0;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    background-color: #ffffff;
+    z-index: 1000;        
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.05);
+    
+    display: flex;
+    justify-content: center;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.header-container h1 {
+    font-size: 22px;
+    color: #2F4F39;
+    font-weight: bold;
+    margin: 0;    
+    
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.header-container img {
+    width: 35px;
+    height: auto;
+}
+
+#theme-dark {
+    display: none;
+}
+
+.message-side {
+    width: 40%;    
+    background-color: #2F4F39;
+    padding: 40px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.message-side h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.message-side p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.data-side {
+    width: 60%;
+    background-color: #F2F2F2;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.data-side h2 {
+    color: #2F4F39;
+    margin-bottom: 25px;
+}
+
+#welcome-msg {
+    color: white;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+form {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    background: none;
+}
+
+.data-side button {
+    margin-top: 20px;
+    background-color: #2F4F39;
+    color: white;
+    border: none;
+    padding: 12px 0;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.data-side button:hover {
+    transform: scale(1.05);
+}
+
+.message-side button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 35px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.message-side button:hover {
+    background-color: white;
+    color: #2F4F39;
+    transform: scale(1.05);
+}
+
+.input-box select {
+    width: 100%;
+    border: none;
+    background: none;
+    font-size: 14px;
+}
+
+
+/* TEMA ESCURO */
+
+.dark body {
+    background-color: #0f0f0f;
+}
+
+.dark header {
+    background-color: #111;
+    box-shadow: 0px 2px 10px rgba(255,255,255,0.05);
+}
+
+.dark .header-container h1 {
+    color: #3b6b54;
+}
+
+.dark .container {
+    background-color: #1a1a1a;
+}
+
+.dark .data-side {
+    background-color: #222;
+}
+
+.dark .data-side h2 {
+    color: #3b6b54;
+}
+
+.dark .input-box {
+    background-color: #333;
+}
+
+.dark .input-box input,
+.dark .input-box select {
+    color: #fff;
+}
+
+.dark .data-side button {
+    background-color: #3b6b54;
+}
+
+.dark .message-side {
+    background-color: #3b6b54;
+}
+
+.dark .message-side h2,
+.dark .message-side p {
+    color: white;
+}
+
+* {
+    transition: background-color .3s ease, color .3s ease;
+}
